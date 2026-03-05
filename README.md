@@ -27,7 +27,7 @@ efficiency and overall performance. Our goal is to provide comprehensive busines
 ---
 <h2><a class="anchor" id="dataset"></a>Dataset</h2>
 
-- [ Dataset](hotel_bookings 2.csv)
+- [ Dataset](hotel_bookings.csv)
 - Cleaned using Python
 - Missing values handled
 - Removed outliers during data preprocessing.
@@ -64,7 +64,6 @@ Performed data analysis and visualization using Python to extract key insights:
 
 <h2><a class="anchor" id="conclusion"></a>Conclusion</h2>
 
-## Conclusion
 
 The analysis shows that hotel booking cancellations are influenced by factors such as pricing, booking source, and seasonal demand. Higher room prices tend to increase the likelihood of cancellations, while certain months experience higher reservation activity. These insights can help hotels optimize pricing strategies, improve marketing efforts, and reduce cancellation rates to enhance overall revenue.
 
